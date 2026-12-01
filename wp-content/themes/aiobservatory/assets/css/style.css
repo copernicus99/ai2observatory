@@ -1646,6 +1646,12 @@ nav:before {
     font: 12px/1.4 "Share Tech Mono", Helvetica, Arial, sans-serif;
   }
   .landing-page .homepage-menu-list a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-  .landing-page #fullpage.open, .landing-page #header.open,
-  .landing-page #video-jsi.open, .landing-page #poster.open { margin-left: 0; }
+  /* Move page content and its backgrounds beside the 140px drawer. */
+  .landing-page #fullpage, .landing-page #header, .landing-page #video-jsi,
+  .landing-page #posterz, .landing-page #bg-video {
+    transition: margin-left .25s ease;
+  }
+  .landing-page.open #fullpage, .landing-page.open #header,
+  .landing-page.open #video-jsi, .landing-page.open #posterz,
+  .landing-page.open #bg-video { margin-left: 140px; }
 }
