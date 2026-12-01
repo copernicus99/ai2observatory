@@ -1587,7 +1587,7 @@ nav:before {
 .inquiry-content .btn { max-width: 100%; white-space: normal; }
 
 /* Requested service-page navigation and content spacing. */
-.service-page .spaced-content > p { margin-bottom: 1.5rem; }
+.service-page .spaced-content > p { margin-bottom: 24px; }
 .inquiry-content .email-action { padding-bottom: 24px; }
 .inquiry-content .email-action .btn { margin-bottom: 0; }
 .robotic-intro { text-align: center; }

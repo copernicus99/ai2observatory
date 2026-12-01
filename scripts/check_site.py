@@ -44,7 +44,7 @@ class SitePaths(unittest.TestCase):
                 if tag == "script" or (tag == "link" and attrs.get("rel") == "stylesheet"):
                     value = attrs.get("src" if tag == "script" else "href", "")
                     if value.startswith("/"):
-                        self.assertTrue((ROOT / value.lstrip("/")).is_file(), (page, value))
+                        self.assertTrue((ROOT / urlsplit(value).path.lstrip("/")).is_file(), (page, value))
 
     def test_all_imported_theme_stylesheets_exist(self):
         css = ROOT / "wp-content/themes/aiobservatory/assets/css/style.css"
