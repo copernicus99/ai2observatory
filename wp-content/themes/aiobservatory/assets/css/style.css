@@ -1620,3 +1620,6 @@ nav:before {
 @media (max-width: 996px) {
     .service-page .conten-wrap { display: block; margin-left: 0; margin-right: 0; }
 }
+
+/* Separate each completed image/metadata pair from the next target. */
+.astrophotography-page .recovered-photo + .recovered-photo { margin-top: 96px; }
