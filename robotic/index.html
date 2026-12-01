@@ -56,7 +56,7 @@
 
 
 
-<body >
+<body class="service-page">
 
 
 <!--  I added this div to source my own video & poster -->
@@ -130,7 +130,8 @@
             
        <div class="home-btn-wrapper"> <!-- 5 BUTTONS -->
 			  
-			     <div id="append-sub-menu"></div>
+			     <a class="btn btn-transparent mobile-home-return" href="/">&lt;&lt; Home</a>
+                 <div id="append-sub-menu"></div>
 				  
 
 
@@ -141,7 +142,13 @@
             <br>
             <br>
             <div class="conten-wrap spaced-content">
-<p>Robotic telescope development at AI² Observatory.</p><figure class="recovered-photo"><a href="/wp-content/themes/aiobservatory/assets/img/RC20.PNG"><img src="/wp-content/themes/aiobservatory/assets/img/RC20.PNG" width="428" height="420" alt="Robotic telescope" loading="lazy"></a><figcaption><strong>Robotic telescope</strong><p>Telescope photograph from the original observatory archive.</p></figcaption></figure><p>See the <a href="/hardware/">Station 1 hardware</a> and <a href="/sofware/">control software</a>.</p>
+<p class="robotic-intro">Robotic telescope development at AI² Observatory.</p><figure class="recovered-photo"><a href="/wp-content/themes/aiobservatory/assets/img/RC20.PNG"><img src="/wp-content/themes/aiobservatory/assets/img/RC20.PNG" width="428" height="420" alt="Robotic telescope" loading="lazy"></a><figcaption><strong>Robotic telescope</strong></figcaption></figure><section class="telescope-development">
+<h2>From optical fabrication to autonomous observation</h2>
+<p>At AI² Observatory, telescope development spans the full instrument lifecycle. We build telescopes from scratch, including grinding, polishing and figuring primary mirrors, and integrating optical assemblies with mechanically stable support structures. Optical alignment, collimation and system testing bring these components together as working astronomical instruments.</p>
+<p>We also assemble telescope kits and engineer commercially produced telescopes for fully automatic, completely remote operation. This work integrates precision mount control, motorized focusing, imaging sensors and filter wheels with observatory control software, dome coordination and weather monitoring.</p>
+<p>Automation links target acquisition, pointing correction, image capture and data storage into repeatable observing sequences. Remote monitoring and environmental safety interlocks support unattended operation, allowing instruments to execute scheduled programs while operators supervise performance and review the resulting observations from off-site locations.</p>
+</section>
+<p>See the <a href="/hardware/">Station 1 hardware</a> and <a href="/sofware/">control software</a>.</p>
             </div>
           </div>
         </div>
@@ -265,11 +272,8 @@
         </li>                           
     
 
-    <li>
-        <a href="/" class=""><span></span>
-           
-        </a>
-        <div class="fp-tooltip left"> << HOME</div>
+    <li class="home-return">
+        <a href="/" class="home-return-link" aria-label="Return to home"><span></span><span class="home-return-label">&lt;&lt; Home</span></a>
     
         
         </li>                           
