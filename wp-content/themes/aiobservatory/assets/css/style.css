@@ -1623,3 +1623,25 @@ nav:before {
 
 /* Separate each completed image/metadata pair from the next target. */
 .astrophotography-page .recovered-photo + .recovered-photo { margin-top: 96px; }
+
+/* Homepage drawer must not share the desktop dot navigation's ID or layout. */
+.landing-page #homepage-mobile-menu { display: none; }
+@media (max-width: 996px) {
+  .landing-page #homepage-mobile-menu {
+    display: block; position: fixed; top: 0; bottom: 0; left: 0;
+    width: 180px; height: 100%; background: #545454;
+    transform: translateX(-100%); visibility: hidden; pointer-events: none;
+    overflow-y: auto; transition: transform .25s ease, visibility .25s;
+  }
+  .landing-page #homepage-mobile-menu::before { display: none; }
+  .landing-page.open #homepage-mobile-menu {
+    transform: translateX(0); visibility: visible; pointer-events: auto;
+  }
+  .landing-page .homepage-menu-list { list-style: none; margin: 0; padding: 84px 16px 24px; }
+  .landing-page .homepage-menu-list a {
+    display: block; padding: 12px 0; color: #fff; font: 16px/1.5 "Share Tech Mono", monospace;
+  }
+  .landing-page .homepage-menu-list a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .landing-page #fullpage.open, .landing-page #header.open,
+  .landing-page #video-jsi.open, .landing-page #poster.open { margin-left: 0; }
+}

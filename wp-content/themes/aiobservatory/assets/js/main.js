@@ -119,16 +119,7 @@ fullpage
       },
 
       afterLoad: function(anchorLink, index) {
-        if (!isMobile){
         _leftNavToggle();
-        }
-        if(isMobile){
-        $('.mob-nav').html($('#fp-nav').html());
-        $('.mob-nav').attr('id','fp-nav');
-        $('.mob-nav').addClass('manu-nav');
-        $('.mob-nav').find('ul').addClass('menu');
-        $('#fp-nav.left').hide();
-      }
         if (!isMobile && !$('html').hasClass('ie9')) {
 
           $(this).find('.animated').each(function() {
@@ -331,47 +322,13 @@ nav
 =================================================*/
 
   function _leftNavToggle() {
-
-    if ($(window).width() < 980) {
-        $('#video-control').css({'margin-left':'40px'});
-        $('.mob-nav').show();
-        $('.mob-nav').html($('#fp-nav').html());
-        $('.mob-nav').attr('id','fp-nav');
-        $('.mob-nav').addClass('manu-nav');
-        $('.mob-nav').find('ul').addClass('menu');
-        $('#fp-nav.left').hide();
-        //$('#fp-nav.left').html('');
-    }
-    else {
-       $('#video-control').css({'margin-left':'0px'});
-      $('#fp-nav.left').show();
-      $('.mob-nav').hide();
-      $('.mob-nav').removeAttr('id');
-      //$('#p-nav').html($('.mob-nav').html());
-      //$('.mob-nav').html('');
-    }
+    // The mobile menu has its own links and must never inherit #fp-nav styles.
+    $('#fp-nav').toggle($(window).width() > 996 && !isMobile);
   }
-  
-  function _leftNavLoadToggle() {
-    if ($(window).width() < 980) {
-    
-        $('#video-control').css({'margin-left':'40px'});
-        $('.mob-nav').html($('#fp-nav').html());
-        //$('.mob-nav').attr('id','fp-nav');
-        $('.mob-nav').addClass('manu-nav');
-        $('.mob-nav').find('ul').addClass('menu');
-        $('#fp-nav.left').hide();
-        //$('#fp-nav.left').html('');
-    }
-    else {
-       $('#video-control').css({'margin-left':'0px'});
-      $('#fp-nav.left').show();
-      $('.mob-nav').removeAttr('id');
-      //$('#p-nav').html($('.mob-nav').html());
-      //$('.mob-nav').html('');
-    }
-}
 
+  function _leftNavLoadToggle() {
+    _leftNavToggle();
+  }
 
 /*=================================================
 shuffle text
