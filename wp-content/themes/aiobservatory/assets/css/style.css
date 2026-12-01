@@ -1629,7 +1629,7 @@ nav:before {
 @media (max-width: 996px) {
   .landing-page #homepage-mobile-menu {
     display: block; position: fixed; top: 0; bottom: 0; left: 0;
-    width: 180px; height: 100%; background: #545454;
+    width: 140px; height: 100%; background: #545454;
     transform: translateX(-100%); visibility: hidden; pointer-events: none;
     overflow-y: auto; transition: transform .25s ease, visibility .25s;
   }
@@ -1637,9 +1637,13 @@ nav:before {
   .landing-page.open #homepage-mobile-menu {
     transform: translateX(0); visibility: visible; pointer-events: auto;
   }
-  .landing-page .homepage-menu-list { list-style: none; margin: 0; padding: 84px 16px 24px; }
+  .landing-page .homepage-menu-list {
+    position: absolute; top: 50%; left: 62px; width: 100px;
+    transform: translate(-50%, -50%); list-style: none; margin: 0; padding: 0;
+  }
   .landing-page .homepage-menu-list a {
-    display: block; padding: 12px 0; color: #fff; font: 16px/1.5 "Share Tech Mono", monospace;
+    display: block; padding: 0; color: #fff;
+    font: 12px/1.4 "Share Tech Mono", Helvetica, Arial, sans-serif;
   }
   .landing-page .homepage-menu-list a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
   .landing-page #fullpage.open, .landing-page #header.open,
